@@ -1,0 +1,11 @@
+streamlit
+pandas
+matplotlib
+plotly
+scikit-learn
+openpyxl
+wordcloud
+spacy
+transformers
+torch
+joblib
